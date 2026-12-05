@@ -1,7 +1,7 @@
 FROM public.ecr.aws/docker/library/alpine:3.18.2
 
 ENV HADOLINT_VERSION=2.12.0
-ENV HADOLINT_SHA256SUM=2a5b7afcab91645c39a7cebefcd835b865f7488e69be24567f433dfc3d41cd27
+ENV HADOLINT_SHA256SUM=56de6d5e5ec427e17b74fa48d51271c7fc0d61244bf5c90e828aab8362d55010
 ENV HADOLINT_DOWNLOAD=https://github.com/hadolint/hadolint/releases/download/v${HADOLINT_VERSION}/hadolint-Linux-x86_64
 
 COPY hadolint-action.sh /usr/local/bin/hadolint-action
